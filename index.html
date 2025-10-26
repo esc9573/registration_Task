@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
+            background-color: rgb(74, 74, 74);
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+        }
+        
+        .profile {
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0px 3px 6px black;
+            width: 400px;
+            background-color: rgb(255, 255, 255);
+        }
+        
+        .infor {
+            display: flex;
+            margin-bottom: 15px;
+            justify-content: space-around;
+            align-items: center;
+        }
+        
+        .pic {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+        }
+        
+        .information-buttons {
+            border: 1px solid #ccc;
+            background-color: white;
+            font-size: 14px;
+            padding: 16px;
+            margin-left: 7px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        
+        .information {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: -10px;
+        }
+        
+        h2 {
+            font-size: 14px;
+            margin: 0;
+        }
+        
+        .email_product {
+            font-size: 13px;
+            color: rgba(88, 88, 88, 0.7);
+            margin-bottom: 10px;
+        }
+        
+        .button_vrife {
+            background-color: rgb(255, 255, 255);
+            padding: 11px;
+            font-size: 12px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+        
+        hr {
+            color: black;
+        }
+        
+        .main_inputs_info {
+            margin: 15px 0;
+        }
+        
+        label {
+            display: block;
+            margin: 8px 0 4px;
+            font-size: 14px;
+            text-align: left;
+        }
+        
+        input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+        
+        .left-change {
+            font-size: 14px;
+            text-align: left;
+            margin-top: 15px;
+        }
+        
+        .foteer-img {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .information-button,
+        .information-button-left {
+            background-color: rgb(255, 255, 255);
+            padding: 4px 12px;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+        
+        .foteer-p {
+            font-size: 12px;
+            margin-left: 60px;
+            color: rgba(131, 131, 131, 0.562);
+        }
+        
+        .foteer-buttons {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .left-button {
+            align-items: center;
+            justify-content: left;
+            height: 30px;
+            border: none;
+            border-radius: 4px;
+            background-color: rgba(241, 27, 27, 0.632);
+            color: rgb(255, 0, 0);
+            font-size: 14px;
+        }
+        
+        .foteer-chose {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .foteer-left {
+            padding: 8px 14px;
+            background-color: rgb(253, 253, 253);
+            border-radius: 20px;
+        }
+        
+        .foteer-right {
+            padding: 8px 14px;
+            background-color: rgb(0, 0, 0);
+            border-radius: 20px;
+            color: aliceblue;
+        }
+    </style>
+    <title>Day4</title>
+</head>
+
+<body>
+    <section class="profile">
+        <div class="infor">
+            <img src="./addas.jpg" class="pic" alt="This img my img">
+            <button type="button" class="information-buttons">📄Copy Link</button>
+            <button type="button" class="information-buttons">🪢Edit Profile</button>
+        </div>
+        <div class="information">
+            <h2>Ziad Waleed Sayed</h2>
+            <button type="button" class="button_vrife">✅Verife account</button>
+
+        </div>
+        <p class="email_product">xzczcz@gmail.com</p>
+        <hr>
+
+        <div class="main_inputs_info">
+            <label title="Full name">Full Name</label>
+            <input type="text" required placeholder="Ziad Waleed Sayed">
+
+            <label title="Full name">email</label>
+            <input type="email" required placeholder="xzczcz@gmail.com">
+
+            <label title="Full name">Username</label>
+            <input type="text" required placeholder="Enter The Name">
+
+            <label title="Full name">Phone</label>
+            <input type="number" required placeholder="Enter The Name">
+        </div>
+
+        <h1 class="left-change">Profile Picture</h1>
+        <div class="foteer-img">
+            <img src="./addas.jpg" class="pic" alt="This img my img">
+
+            <button type="button" class="information-button">Upload image</button>
+
+            <button type="button" class="information-button-left">Delete</button>
+
+        </div>
+        <p class="foteer-p">we only support jpeg or png file. 1mb max</p>
+        <hr>
+        <div class="foteer-buttons">
+            <div class="foteer-delete">
+                <button type="button" class="left-button">🗑️Delete Account</button>
+            </div>
+            <div class="foteer-chose">
+                <button type="button" class="foteer-left">Cancle</button>
+                <button type="button" class="foteer-right">Save</button>
+            </div>
+        </div>
+
+    </section>
+</body>
+
+</html>
